@@ -1,7 +1,8 @@
 # Best Excuse Wins
 
-[![Rank](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/rank.svg?repo=Xcryptoid/best-excuse-wins)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9)
-[![Reward](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/reward.svg?repo=Xcryptoid/best-excuse-wins)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9)
+[![make.fun · u-cukimbekk-best-excuse-wins-ff0b70e9](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
+[![rank](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/Xcryptoid/best-excuse-wins/rank.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
+[![reward](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/Xcryptoid/best-excuse-wins/reward.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
 
 A tiny program (standard library only) that writes one short line —
 an excuse for missing a deadline — to `/output/entry.txt`.
